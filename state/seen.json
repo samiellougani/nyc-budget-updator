@@ -15,6 +15,11 @@
       "source": "nyc_comptroller",
       "url": "https://comptroller.nyc.gov/newsroom/testimonies/testimony-of-new-york-city-comptroller-mark-levine-before-the-charter-revision-commission-on-government-efficiency-coge-2/"
     },
+    "0adf7199fddfcb6e74be6d9d802278352aabb944c70b8943abd1f45e4d868a88": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/opinion/2026/11/opinion-sodium-warning-bill-will-protect-new-yorkers-health/417437/"
+    },
     "0cb12c52d4fb6264a1e91940e6b71676d8735cf4e00b2a05a7f4f6ce7b419bee": {
       "first_seen": "2026-07-20",
       "source": "city_and_state",
@@ -50,10 +55,25 @@
       "source": "cbc",
       "url": "https://cbcny.org/research/running-empty"
     },
+    "10d00d26c47e8b79fa31463f2c5bb37198d5944bbe868961f97b372fa78a8bd8": {
+      "first_seen": "2026-12-01",
+      "source": "manhattan_institute",
+      "url": "https://manhattan.institute/article/thankful-that-mamdani-has-moved-slowly-so-far"
+    },
     "126a56308627698d419c6b93623abd6237566d0b06c8de8ed95b79166e94a010": {
       "first_seen": "2026-07-13",
       "source": "the_city",
       "url": "https://www.thecityreporter.nyc/2026/07/08/ice-new-justification-federal-plaza-court-arrests/"
+    },
+    "12ab7cb6da3b515170330d15a6b8f3b57cf3f50d6b4d3fed8fb6459141712c18": {
+      "first_seen": "2026-12-01",
+      "source": "empire_center",
+      "url": "https://www.empirecenter.org/publications/state-personal-income-taxes-2026/"
+    },
+    "13345b6c39c5f10546aa55f9c2d24b2d0dc392dd67afb3e4b02415b42cc25409": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/opinion/2026/11/opinion-nyc-needs-stop-counting-units-and-start-counting-families/417468/"
     },
     "14579cf024d6a807e29cb919ef1d4ca17961f2012b4d65801bf06977ee6c5096": {
       "first_seen": "2026-07-20",
@@ -70,6 +90,11 @@
       "source": "the_city",
       "url": "https://www.thecityreporter.nyc/2026/07/16/nyc-summer-rising-wildfire-smoke-indoor-guidance/"
     },
+    "177179a7fb4ad1599fd579bdf3e8137e14e8f58f0faa4add32363bc760a48af8": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/10/new-windsor-man-sentenced-six-18-years-prison-connection-theft-over-34-million-new-york-submitting"
+    },
     "18431d070cc9b4f026738c7bceb5f81097725ee493b043bae82d38bfa624638a": {
       "first_seen": "2026-07-13",
       "source": "the_city",
@@ -79,6 +104,11 @@
       "first_seen": "2026-07-13",
       "source": "cbc",
       "url": "https://cbcny.org/research/all-aboard"
+    },
+    "1aed0f43f139cfb8f7d5db15deb353660ee6b327a8d740ec60e347be90676390": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/personality/2026/12/rama-substack-now/417484/"
     },
     "1c5f388dbcf1a0be67f9a8a0355fb45808c998510de836b062191a678ae79432": {
       "first_seen": "2026-07-13",
@@ -99,6 +129,11 @@
       "first_seen": "2026-07-13",
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/politics/2026/07/national-dems-embrace-conleys-challenge-gop-rep-lawler/414667/"
+    },
+    "275f912b1e70313475bb6f5b02889dfdd1bbba6badafaef7a469a6dbc67715b3": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/25/rent-freeze-ruling-landlords-affordability-living-costs/"
     },
     "276ff427200bd45872f571101ad45ba8091f933ae3393bf72febfa7ada6cd991": {
       "first_seen": "2026-07-13",
@@ -125,6 +160,11 @@
       "source": "empire_center",
       "url": "https://www.empirecenter.org/publications/the-attorney-generals-mfcu-snafu/"
     },
+    "2fcf32b0ac0f860dcfc9a60965776eb7912f4d48d0711588dd7957ff7cadb941": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/25/omny-mta-fines-cubic-fare-software/"
+    },
     "31ba5532a8b554824cc993bf8ab911c858f80a5c04667c28c58d00046908c27a": {
       "first_seen": "2026-07-13",
       "source": "city_and_state",
@@ -144,6 +184,26 @@
       "first_seen": "2026-07-13",
       "source": "nys_comptroller",
       "url": "https://www.osc.ny.gov/press/releases/2026/06/dinapoli-nyc-executive-budget-currently-balanced-risks-threaten-long-term-fiscal-stability"
+    },
+    "37b7db621714291c0fa47545d814aa06569df800f6e3cd657cfd9bc280598749": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/state-comptroller-dinapoli-releases-municipal-school-audits"
+    },
+    "3ae2ee1bdaa0b6be20afd31e53fc0ce2880731ec13fb3605ecd55f9ba529189b": {
+      "first_seen": "2026-12-01",
+      "source": "manhattan_institute",
+      "url": "https://manhattan.institute/article/american-retirees-need-to-hold-more-stocks-really"
+    },
+    "3b6115e9ea80650ae29cf79b732dfec1a02a6b310af5490963b52b61a0854139": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-local-sales-tax-collections--up-76-percent"
+    },
+    "40ba0dcbb39b1b8bf0c684c6c091755f8ab4e4fd9e72763cba4c623e64331154": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/10/town-taylor-tax-collector-arrested-allegedly-stealing-over-18000-town"
     },
     "423718ba6608c6394ec3a0aef23e4f8ee08ef4c87867fa44d41ec8ccba78931c": {
       "first_seen": "2026-07-20",
@@ -170,6 +230,11 @@
       "source": "cbc",
       "url": "https://cbcny.org/research/false-choice"
     },
+    "45d567d6535cecef66f0112b99cc2a1582c73ef70bd625b9af5de757f14361cf": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/state-comptroller-dinapoli-releases-municipal-school-audits-0"
+    },
     "46199067fe1ea422dcf771c8edd9abe7a3a3646ba026c43c366accbeac6d0336": {
       "first_seen": "2026-07-20",
       "source": "ny_focus",
@@ -185,10 +250,25 @@
       "source": "nys_comptroller",
       "url": "https://www.osc.ny.gov/press/releases/2026/07/dinapoli-tax-cap-remains-2-percent-2027"
     },
+    "4f5386787959e2742a6f6685eb99b9b8b4cceda166edd8f15911dbc2f3225027": {
+      "first_seen": "2026-12-01",
+      "source": "ny_focus",
+      "url": "https://nysfocus.com/2026/12/01/new-york-teachers-ai-screens-survey"
+    },
+    "50178887a32abab35e548bc98d1b7af2d1cb1ae9dbfa41defc21d194456ae8bf": {
+      "first_seen": "2026-12-01",
+      "source": "empire_center",
+      "url": "https://www.empirecenter.org/publications/state-corporate-income-taxes-2026/"
+    },
     "50f06525c6cc616f646b87f7075ed9944c34f612991ec5ead5bd47de4507cec6": {
       "first_seen": "2026-07-13",
       "source": "cbc",
       "url": "https://cbcny.org/research/top-charts-3"
+    },
+    "5227b321dfbfc3a28a8ca8c96d9c1f384fe8f738e9a33969d57ee673f5dae116": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-and-ulster-co-da-nneji-owner-medical-transportation-company-pleads-guilty-medicaid-fraud"
     },
     "561b9bc51ebe53fb5123a9f7c066602325e6ffa4c5f2b1cce0335ce3ffe9fee4": {
       "first_seen": "2026-07-20",
@@ -205,10 +285,30 @@
       "source": "nys_comptroller",
       "url": "https://www.osc.ny.gov/press/releases/2026/07/dinapoli-business-tax-receipts-drive-higher-collections-first-quarter"
     },
+    "57d3b206ccafe45d3891f04feba791ae434e8a71454229d719b42caac6463351": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/nyn-media/2026/11/opinion-new-school-old-airport-should-be-future/417458/"
+    },
     "5848a2cde27096409f068a0d728f85fbc85df5a75fa20ce1cf9830b171a13f1a": {
       "first_seen": "2026-07-13",
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/politics/2026/07/26-new-rules-elections-26/414701/"
+    },
+    "5934067c1905ab437066afd640d31078299f5942aa8624f1e371fb7c4b2e138d": {
+      "first_seen": "2026-12-01",
+      "source": "nyc_comptroller",
+      "url": "https://comptroller.nyc.gov/newsroom/newsletter/new-york-by-the-numbers-monthly-economic-and-fiscal-outlook-no-119-nov-2026/"
+    },
+    "59f1de37f62799e0840a45421ba4ee436c479b2ea1200852429f0d8d1ece7cab": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-statement-new-york-citys-fiscal-year-2027-november-budget-modification"
+    },
+    "5c026dde4fb3036b8072f01949c551a3591a3ea20d99706e172cc50d951b20a8": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/30/ny-health-insurance-coverage-costs-premiums-tom-dinapoli/"
     },
     "5cfb36f473d936aa4d157f4375a879a23ed6f1936bd33316db31f34c2cca9d43": {
       "first_seen": "2026-07-13",
@@ -240,6 +340,16 @@
       "source": "the_city",
       "url": "https://www.thecityreporter.nyc/2026/07/13/world-cup-hotel-bust-watch-parties-economy-sports-bars/"
     },
+    "664dbe0e2b26fdcb63709148d40b97e9180773a5f2fc21e878129374e6bd4bff": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/30/infectious-disease-grants-cdc-health-hospitals-prep-testing/"
+    },
+    "688c29d3944f55c77a3bac82297b37eb72855f05ffba4c24fb3a63c8bc601bbc": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/transportation-company-owner-pleads-guilty-stealing-18-million-medicaid-program"
+    },
     "6aa782d1f8133fecf98a2b466c43486c7d0f40c5f4f0195aed52ea9f90162c40": {
       "first_seen": "2026-07-20",
       "source": "city_and_state",
@@ -249,6 +359,11 @@
       "first_seen": "2026-07-20",
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/politics/2026/07/mamdani-raises-304000-first-reelection-filing/414803/"
+    },
+    "6bd0b0f552cfaf5f77c7d56c539ca05031f188bdd90c329a87f234949ed1ee14": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/10/dinapoli-economic-report-shows-signs-strength-richmond-hill-and-ozone-park-area-southeast-queens"
     },
     "6c6d3486ce7444d792c985cf11b73a6b1e7e190b9fee5a1071e5310b9e9341eb": {
       "first_seen": "2026-07-20",
@@ -265,6 +380,11 @@
       "source": "manhattan_institute",
       "url": "https://manhattan.institute/article/mamdanis-ac-warning-revealed-that-nys-power-grid-is-in-big-trouble-and-its-a-problem-he-helped-cause"
     },
+    "6ffc931d6df46f134b45df9258b1f40dc0f07e0b3c3be7405033ef4495641db0": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-family-members-charged-theft-47m-state-medicaid-program"
+    },
     "716170d59e58d6b7bf1422bc888270233ab130aed50f79798dab1dd8cbb796f8": {
       "first_seen": "2026-07-13",
       "source": "city_and_state",
@@ -274,6 +394,11 @@
       "first_seen": "2026-07-13",
       "source": "the_city",
       "url": "https://www.thecityreporter.nyc/2026/07/10/red-hook-pool-parks-martin-maher/"
+    },
+    "72067025bcf74844a95c1676330d1c16e2617c2aacddeac1b226197a5ddc9961": {
+      "first_seen": "2026-12-01",
+      "source": "nyc_comptroller",
+      "url": "https://comptroller.nyc.gov/newsroom/comptroller-levine-issues-new-cybersecurity-directive-to-protect-new-york-city-payroll-payments-and-public-funds/"
     },
     "728df8d2c51f62cb59d1b3ca5b7afc3c0ddca3ed0f79163f81d6b8479d23dc65": {
       "first_seen": "2026-07-20",
@@ -335,6 +460,11 @@
       "source": "nys_comptroller",
       "url": "https://www.osc.ny.gov/press/releases/2026/06/state-comptroller-dinapoli-releases-municipal-audits-0"
     },
+    "7a36083584da2d6fe959d25fe1a542de83d611640642da5c8efae7e7c3853c5c": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/personality/2026/11/andrea-stewart-cousins-dies-76/417444/"
+    },
     "828c95e6ec7b62f0837cfdbb600620cd267652fcfbddf69e8ab9cc3d1a11c825": {
       "first_seen": "2026-07-13",
       "source": "cbc",
@@ -365,10 +495,20 @@
       "source": "nys_comptroller",
       "url": "https://www.osc.ny.gov/press/releases/2026/06/state-comptroller-dinapoli-releases-municipal-audits"
     },
+    "8c7c552cd438dd7ea0850553e88bc249123761a139eefdd4f1810a93b880ac5f": {
+      "first_seen": "2026-12-01",
+      "source": "nyc_comptroller",
+      "url": "https://comptroller.nyc.gov/newsroom/as-storefront-vacancies-persist-across-nyc-comptroller-levine-launches-new-tool-to-track-neighborhood-retail-health/"
+    },
     "912da26914c296240bd684f94bd784c7513a4d290037559398775ca92141d87f": {
       "first_seen": "2026-07-20",
       "source": "the_city",
       "url": "https://www.thecityreporter.nyc/2026/07/16/uft-school-paraprofessionals-payment-council-vote-mamdani/"
+    },
+    "927cd9a52afb17a04f568851166371a0390125cd866803744ce86056b7608981": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-nyc-youth-detention-costs-double-2019"
     },
     "92ae6117fc2faf451d101660bc3bb15a67c33825d55860403dc4675f6e6b046f": {
       "first_seen": "2026-07-13",
@@ -400,6 +540,11 @@
       "source": "manhattan_institute",
       "url": "https://manhattan.institute/article/an-education-agenda-for-new-york-city"
     },
+    "963a8a436b150745e5fdcc0fb1aec4a14551d3d0b1ce7b33ffaa2ab877d80d75": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/state-comptroller-dinapoli-statement-passing-senate-majority-leader-andrea-stewart-cousins"
+    },
     "97a8be2958d70b8b756ab154cdd40aecd6e62c7756d2aa931c9e045a8097b58d": {
       "first_seen": "2026-07-20",
       "source": "nys_comptroller",
@@ -410,6 +555,11 @@
       "source": "cbc",
       "url": "https://cbcny.org/research/paying-parks"
     },
+    "98eda6426fd3fe664e539397b65ca3a5bf85ddc6eb8d83c8d9940d27c8ee20df": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/30/homefirst-how-apply-requirements-paperwork-down-payment/"
+    },
     "99182e72d7056bfc2daaf6459e0bcb4e40e18c1db690ad03d99307fb02cebca4": {
       "first_seen": "2026-07-13",
       "source": "city_and_state",
@@ -419,6 +569,11 @@
       "first_seen": "2026-07-20",
       "source": "nys_comptroller",
       "url": "https://www.osc.ny.gov/press/releases/2026/07/state-comptroller-dinapoli-releases-audits"
+    },
+    "9e24610950981029c7e9e3dc38a88ac7c037738f96d7a638e6ec44dbb9425e3c": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/state-comptroller-dinapoli-and-ulster-county-da-nneji-former-town-supervisor-indicted-alleged-theft"
     },
     "9e3e3335ec80f7d2ad61222eb6bb47fdd4bd8d3974328385c1edb643416217a9": {
       "first_seen": "2026-07-13",
@@ -440,15 +595,35 @@
       "source": "ny_focus",
       "url": "https://nysfocus.com/2026/07/07/ny-pre-k-funds-unused-school-districts"
     },
+    "a2590a8db5f3d110748143e07d44219b83c65e0ab9b8bb022fd6fb428ff726fa": {
+      "first_seen": "2026-12-01",
+      "source": "ny_focus",
+      "url": "https://nysfocus.com/2026/11/30/andrea-stewart-cousins-state-senate-obituary"
+    },
     "a2dd59eba5924633876a905446c103e8706b198f4bc0be4945f3063b625e156d": {
       "first_seen": "2026-07-20",
       "source": "manhattan_institute",
       "url": "https://manhattan.institute/article/nychas-465000-a-year-plumber-is-just-a-taste-of-its-massive-dysfunction"
     },
+    "a43b68ae51636164c6e85f0da3557c80a13c43e7c66ec8896fc2fcc3fd877c28": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-state-pension-fund-valued-307-point-4-billion-end-second-quarter"
+    },
     "a518449221df7bc78fa3339ad8e1bda764797591834e54cf11e7d05ee606b2b6": {
       "first_seen": "2026-07-20",
       "source": "fpi",
       "url": "https://fiscalpolicy.org/new-york-comptrollers-taxpayer-migration-dashboard-doesnt-tell-the-full-story"
+    },
+    "a5defd18265708c233dc767c26044a2a6070d3fd6013ad322f9ae9c2e12e9feb": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/10/state-comptroller-dinapoli-releases-municipal-school-audits-0"
+    },
+    "a6ad53511e5e2a0eb48e6f5c08e99c663697991833394da69996c90e34c2155c": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/politics/2026/11/hochul-plans-jan-8-inauguration-carnegie-hall/417436/"
     },
     "a744fb41ea5cd88a36ea624624b6c72168a2f3ddc094e45720ffd57f6994a5cf": {
       "first_seen": "2026-07-13",
@@ -490,6 +665,11 @@
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/politics/2026/07/horse-carriage-ban-sponsor-chris-marte-having-moment/414790/"
     },
+    "b2750f4f17102a49215d6f2738fa94a3d7a8dbdbe8f91ad8acf3c507999168a7": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/state-comptroller-dinapoli-and-attorney-general-james-encourage-charities-and-nonprofits-claim"
+    },
     "b7d798c8318afa83f2f7a1fd1bc6efcf5dd8ebebec1ee873c63aca661925a241": {
       "first_seen": "2026-07-20",
       "source": "the_city",
@@ -504,6 +684,16 @@
       "first_seen": "2026-07-20",
       "source": "the_city",
       "url": "https://www.thecityreporter.nyc/2026/07/20/legionnaires-disease-staff-shortages-nyc-health-department/"
+    },
+    "b85d6256f5e86ed6896d9c3faaf457c3a4777b96aa83683d2ce2ca511fe95d16": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/politics/2026/11/questions-andrea-stewart-cousins-death-leaves-state-senate/417461/"
+    },
+    "b888d50a5980bb5215efb968070dc980f9f3e793bb4c6aa252ef25cb5e9ad04b": {
+      "first_seen": "2026-12-01",
+      "source": "city_and_state",
+      "url": "https://www.cityandstateny.com/policy/2026/11/ai-regulation-will-be-key-topic-state-state-address-hochul-says/417439/"
     },
     "b95d5f03d30d1710397084b4f09ad5c6c62659a970da45c933a68f5de5231260": {
       "first_seen": "2026-07-13",
@@ -540,10 +730,25 @@
       "source": "manhattan_institute",
       "url": "https://manhattan.institute/article/adams-650m-plan-for-homeless-mentally-ill-holds-a-mirror-to-his-troubled-tenure-2"
     },
+    "c4031cf1bf86197c1639110a8ced74bfe9df90ea068ac9e25c90acb7395dd1b0": {
+      "first_seen": "2026-12-01",
+      "source": "nyc_comptroller",
+      "url": "https://comptroller.nyc.gov/newsroom/nyc-comptroller-levine-issues-annual-report-on-capital-debt-obligations-for-fiscal-year-2027/"
+    },
+    "c5e683ff9efc04e6385aaf5e5318446ae192793ce78658157c44ed99963e9f27": {
+      "first_seen": "2026-12-01",
+      "source": "empire_center",
+      "url": "https://www.empirecenter.org/publications/new-york-above-average-natural-gas-prices-very-high-electricity-prices/"
+    },
     "c973575b08839234bbce7906aa90622ba3a04c1e319f8fae05098465daa979f1": {
       "first_seen": "2026-07-13",
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/policy/2026/07/legislation-ban-horse-carriages-nears-majority-support/414703/"
+    },
+    "ca4a2a6fd367d341e27d9c8f16c3f8422014f08c775457233ab1f6a9951212fe": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-nassau-county-man-charged-stealing-over-100000-nys-pension-payments"
     },
     "ca86c9248032eff5591e5147ef8b0cb2cf370689fb038c7bf0eba8180069a260": {
       "first_seen": "2026-07-20",
@@ -559,6 +764,16 @@
       "first_seen": "2026-07-13",
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/personality/2026/07/weeks-biggest-winners-losers-july-10-2026/414692/"
+    },
+    "cf4148c1a7f556f99302cdfa5ff16bdc371dd3cdd9b2077f5c6c96066b9a1fa4": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/30/andrea-stewart-cousins-death-faqnyc-podcast/"
+    },
+    "cf96287be64ac4f12a9c6eca7659af047ea6bc41f79f79e7e7458ed780e8710c": {
+      "first_seen": "2026-12-01",
+      "source": "empire_center",
+      "url": "https://www.empirecenter.org/publications/state-and-local-taxes-per-capita-2026/"
     },
     "d07f1538e9328e586cbc382e750469f4e0f86e94fc6293a43057e6e22fc711c0": {
       "first_seen": "2026-07-13",
@@ -590,6 +805,11 @@
       "source": "cbc",
       "url": "https://cbcny.org/research/straight-new-yorkers-2025"
     },
+    "dccac300ddb4ef8095df99b31c337a2fc0ae9cd335c6fdbca925ef102da187d1": {
+      "first_seen": "2026-12-01",
+      "source": "empire_center",
+      "url": "https://www.empirecenter.org/publications/state-property-taxes-2026/"
+    },
     "e0d018d7ad11d5e7c1248f864aff2d0f8f7b75dee2b58ab4aec3b0ade5ab2fc4": {
       "first_seen": "2026-07-13",
       "source": "nys_comptroller",
@@ -604,6 +824,11 @@
       "first_seen": "2026-07-20",
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/opinion/2026/07/opinion-nycs-proposed-horse-carriage-ban-driven-emotion-and-propaganda/414839/"
+    },
+    "e5d2c165da54e1a112b2c4654d2c82a9240dbbcf8024e93c4dc6dde09ee51aa8": {
+      "first_seen": "2026-12-01",
+      "source": "nys_comptroller",
+      "url": "https://www.osc.ny.gov/press/releases/2026/11/dinapoli-new-yorkers-health-insurance-premium-increases-outpace-wages-and-inflation"
     },
     "e6b00205f63f4204638569346948cbbd0f21f224eff1058723a9ec412a4c18b6": {
       "first_seen": "2026-07-13",
@@ -635,6 +860,11 @@
       "source": "cbc",
       "url": "https://cbcny.org/research/five-things-we-finally-learned-about-new-york-states-bloated-budget"
     },
+    "eaeee0f794c22b8aefd4e2d5c848a40e9155dfce7af6b94c1ef323d6be16f7e5": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/25/rikers-island-overdose-delay-federal-monitor-steve-martin/"
+    },
     "eb5d03af897d6de5e798e37c1f5e54f1fbfda4e4fdb885c73b54613ac7aa51f7": {
       "first_seen": "2026-07-13",
       "source": "nys_comptroller",
@@ -655,6 +885,11 @@
       "source": "nys_comptroller",
       "url": "https://www.osc.ny.gov/press/releases/2026/06/comptroller-dinapoli-and-attorney-general-james-announce-takedown-9-million-medicaid-fraud-scheme-new"
     },
+    "f0c665a06ec5817b5d41c58bff18276b7974a8f747c5450e7990905fa6aaa603": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/25/amazon-jfk8-ny-labor-department-safety-investigation/"
+    },
     "f17253a52e5a4898ff78831751c0c65b65021261b6aff3b549a83a2186d22a4f": {
       "first_seen": "2026-07-13",
       "source": "cbc",
@@ -664,7 +899,11 @@
       "first_seen": "2026-07-20",
       "source": "city_and_state",
       "url": "https://www.cityandstateny.com/policy/2026/07/aging-leaders-celebrate-new-funding-amid-demographic-boom/414802/"
+    },
+    "f6f21bf67bbdb73d653405423f7ed764da5062c15571900d50e29c62158f784e": {
+      "first_seen": "2026-12-01",
+      "source": "the_city",
+      "url": "https://www.thecityreporter.nyc/2026/11/30/homefirst-down-payment-loan-homeowner-program-closing-costs/"
     }
-  },
-  "version": 1
+  }
 }
